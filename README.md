@@ -1,142 +1,33 @@
-<h1 align="center">Murylo Marques</h1>
+# Murylo Brayan De Sousa Marques
 
-<h3 align="center">
-Software Engineer • Data Engineering • Cloud • AI Products
-</h3>
+**Dados, automação e integrações**
 
-<p align="center">
-Building scalable systems, SaaS platforms and modern data pipelines
-</p>
+Desenvolvo automações, integrações e rotinas de dados com Python, SQL e APIs REST. Atuo com desenvolvimento desde 2023 e atualmente sou Analista de Melhoria Contínua Júnior na Desktop.
 
----
+## Experiência profissional
 
-# 👨‍💻 About Me
+- Automações e processos de ETL em Python, incluindo integrações entre Salesforce e MySQL.
+- Integrações com APIs REST, OAuth, SOQL e sistemas internos.
+- Consultas, views, procedures e rotinas de carga em SQL/MySQL.
+- Ferramentas internas com banco de dados e interfaces em JavaScript/TypeScript.
+- Participação no levantamento de requisitos, desenvolvimento, testes, implantação e acompanhamento das soluções com as áreas operacionais.
 
-Software engineer focused on building **scalable systems, SaaS products and modern data platforms**.
+## Projetos de estudo
 
-I work across the entire stack — from **backend architecture and APIs** to **data pipelines, cloud infrastructure and AI-powered applications**.
+Estes repositórios são estudos independentes. Os READMEs descrevem a implementação, a execução local e os limites atuais de cada projeto.
 
-My goal is to design systems that are **reliable, scalable and production-ready**, combining **software engineering with modern data engineering practices**.
+| Projeto | O que apresenta |
+| --- | --- |
+| [crypto-data-pipeline](https://github.com/murylomarques/crypto-data-pipeline) | Python, PostgreSQL, dbt e Airflow. Ingestão de snapshots, persistência raw e carga por upsert. O CI atual valida sintaxe e configuração. |
+| [enterprise-iam-service](https://github.com/murylomarques/enterprise-iam-service) | API em Java/Spring Boot para estudar autenticação JWT e modelagem de empresas, usuários e papéis. Rotação de refresh tokens e isolamento entre empresas fazem parte da evolução do projeto. |
+| [FieldOps-Sentinel-AI](https://github.com/murylomarques/FieldOps-Sentinel-AI) | FastAPI, dados sintéticos e fluxos de recomendação, aprovação e auditoria para operações de campo, com testes do back-end. |
 
-### Areas of Interest
+Meu foco de aprofundamento é a confiabilidade dos pipelines: idempotência, recuperação de falhas, reprocessamento e testes de integração.
 
-- 🚀 SaaS product development
-- 📊 Data engineering and data pipelines
-- ☁️ Cloud-native architectures
-- 🔐 Secure backend APIs
-- 🧠 AI integration (LLMs) into real applications
+## Formação
 
----
+Bacharelado em Ciência da Computação na Anhanguera, em andamento, com conclusão prevista para 2029.
 
-# 🛠 Tech Stack
+## Contato
 
-### Backend Engineering
-
-- Python (FastAPI)
-- Java (Spring Boot)
-- REST APIs
-- JWT Authentication
-- Microservices architecture
-
-### Data Engineering
-
-- SQL (PostgreSQL / MySQL)
-- ETL / ELT pipelines
-- Data modeling
-- Data ingestion
-- Analytics engineering
-
-### Frontend
-
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-
-### Cloud & DevOps
-
-- Docker
-- GitHub Actions
-- Vercel
-- Render
-- Supabase (PostgreSQL)
-
-### Databases
-
-- PostgreSQL
-- MySQL
-- H2 (testing)
-
----
-
-# 🚀 Featured Projects
-
-## 🥗 AI Nutrition Coach — SaaS Application
-
-Full-stack SaaS platform that generates personalized nutrition plans using **Generative AI (Google Gemini)**.
-
-### Tech Stack
-
-- FastAPI
-- PostgreSQL
-- React + TypeScript
-- Vercel + Render
-
-### Features
-
-- AI-powered nutrition plan generation
-- Cloud deployment
-- Resilient architecture
-- Data persistence
-- PDF generation
-
-🔗 https://ai-nutrition-coach-sigma.vercel.app
-
----
-
-## 🔐 Authentication API (Spring Boot)
-
-Secure REST API focused on **authentication and authorization**.
-
-### Features
-
-- JWT authentication
-- Role-based access control
-- BCrypt password encryption
-- Unit tests (JUnit + Mockito)
-
----
-
-## 📊 Data Pipeline Project (In Progress)
-
-End-to-end **data pipeline** designed to ingest, process and store data for analytics.
-
-### Technologies
-
-- Python
-- PostgreSQL
-- Docker
-
-### Features
-
-- automated ingestion
-- data transformation
-- analytics-ready datasets
-
----
-
-# 📫 Contact
-
-- 💼 LinkedIn: https://www.linkedin.com/in/murylo-marques
-- 📧 Email: murylobrayan@gmail.com
-
----
-
-# 🎮 Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/murylomarques/murylomarques/output/pacman-contribution-graph-dark.svg">
-    <img src="https://raw.githubusercontent.com/murylomarques/murylomarques/output/pacman-contribution-graph.svg">
-  </picture>
-</p>
+[LinkedIn](https://www.linkedin.com/in/murylo-marques/)
