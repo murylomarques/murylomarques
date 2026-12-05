@@ -12,6 +12,10 @@ Desenvolvo automações, integrações e rotinas de dados com Python, SQL e APIs
 - Ferramentas internas com banco de dados e interfaces em JavaScript/TypeScript.
 - Participação no levantamento de requisitos, desenvolvimento, testes, implantação e acompanhamento das soluções com as áreas operacionais.
 
+## Equapar
+
+Sou fundador e desenvolvedor da Equapar, software para gestão de repactuações de contratos públicos de serviços terceirizados. Conheça: [https://equapar.com.br/](https://equapar.com.br/)
+
 ## Projetos de estudo
 
 Estes repositórios são estudos independentes. Os READMEs descrevem a implementação, a execução local e os limites atuais de cada projeto.
@@ -30,4 +34,4 @@ Bacharelado em Ciência da Computação na Anhanguera, em andamento, com conclus
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/murylo-marques/)
+Também ofereço projetos de automação em Python, integração de APIs, ETL e ferramentas internas. Contato pelo [LinkedIn](https://www.linkedin.com/in/murylo-marques/).
