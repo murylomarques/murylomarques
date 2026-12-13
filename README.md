@@ -28,6 +28,10 @@ Estes repositórios são estudos independentes. Os READMEs descrevem a implement
 
 Meu foco de aprofundamento é a confiabilidade dos pipelines: idempotência, recuperação de falhas, reprocessamento e testes de integração.
 
+## Evolução recente do portfólio
+
+[Validação de snapshots e testes de carga no crypto-data-pipeline](https://github.com/murylomarques/crypto-data-pipeline/pull/1): evolução em revisão, com testes de contrato, carga repetida, preservação de histórico e rollback executados em PostgreSQL no CI. [Verificação automatizada aprovada](https://github.com/murylomarques/crypto-data-pipeline/actions/runs/49119470447).
+
 ## Formação
 
 Bacharelado em Ciência da Computação na Anhanguera, em andamento, com conclusão prevista para 2029.
